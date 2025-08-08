@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CloudRevol Hosting</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  height: 100%;
+}
+
+body {
+  position: relative;
+  max-height: 5040px; /* slightly less than your footer top */
+  overflow: hidden;
+}
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      overflow-x: hidden;
+      height: auto;
+    }
+ 
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      height: auto;
+    }
+    .container2{
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0px 50px;
+      height: auto;
+    }
+    .imgof {
+      position: absolute;
+      top: 5vh;
+      left: 63vw;
+      width: 30vw;
+      max-width: 350px;
+      height: auto;
+    }
+    .crcrcr {
+      position: absolute;
+      top: 21px;
+      left: 5vw;
+      width: auto;
+      font-size: 2vw;
+      color: #00356A;
+      font-family: 'Poppins', sans-serif;
+      z-index: 1000;
+    }
+    
+    /* Tablet Screens */
+    @media (max-width: 1024px) {
+      .crcrcr {
+        left: 4vw;
+        font-size: 2.5vw;
+      }
+    }
+    
+    /* Mobile Screens */
+    @media (max-width: 768px) {
+      .crcrcr {
+        left: 3vw;
+        font-size: 3vw;
+      }
+    }
+    
+    /* Extra Small Screens */
+    @media (max-width: 480px) {
+      .crcrcr {
+        left: 2vw;
+        font-size: 4vw;
+      }
+    }
+    .header {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 10vh 5vw; /* Adjust padding based on screen size */
+      background-color: #00356A;
+      color: white;
+      font-family: 'Poppins', sans-serif;
+      height: 100vh; /* Ensure header takes up full height */
+    }
+    
+    /* Tablet screens */
+    @media (max-width: 1024px) {
+      .header {
+        padding: 8vh 4vw;
+      }
+    }
+    
+    /* Mobile screens */
+    @media (max-width: 768px) {
+      .header {
+        padding: 6vh 3vw;
+      }
+    }
+    
+    /* Extra small screens */
+    @media (max-width: 480px) {
+      .header {
+        padding: 4vh 2vw;
+      }
+    }
+    .H1forheader {
+      font-size: 2.3rem;
+      margin-bottom: 70px;
+      font-weight: 600;
+      margin-top: 0; /* Ensures the heading is at the very top */
+      margin-left: 0vw; /* Adjusts the left margin for responsiveness */
+    }
+    
+    /* Tablet screens */
+    @media (max-width: 1024px) {
+      .H1forheader {
+        font-size: 2rem;
+        margin-left: 4vw;
+      }
+    }
+    
+    /* Mobile screens */
+    @media (max-width: 768px) {
+      .H1forheader {
+        font-size: 1.8rem;
+        margin-left: 3vw;
+      }
+    }
+    
+    /* Extra small screens */
+    @media (max-width: 480px) {
+      .H1forheader {
+        font-size: 1.6rem;
+        margin-left: 2vw;
+      }
+    }
+    .texthaibhaiduhh {
+      position: absolute;
+      top: 290px;
+      left: 5vw;
+      font-size: 1.4vw;
+      color: white;
+      font-family: 'Poppins', sans-serif;
+      z-index: 1000;
+    }
+    
+    /* Tablet Screens */
+    @media (max-width: 1024px) {
+      .texthaibhaiduhh {
+        left: 4vw;
+        font-size: 3vw;
+      }
+    }
+    
+    /* Mobile Screens */
+    @media (max-width: 768px) {
+      .texthaibhaiduhh {
+        left: 3vw;
+        font-size: 4vw;
+      }
+    }
+    
+    /* Extra Small Screens */
+    @media (max-width: 480px) {
+      .texthaibhaiduhh {
+        left: 2vw;
+        font-size: 5vw;
+      }
+    }
+    .btnhaibhai {
+      position: absolute;
+      top: 16vh; /* Positions the button 55% down from the top of the viewport */
+      left: 0vw; /* Positions the button 5% from the left of the viewport */
+      background-color: #3776D3;
+      border: none;
+      padding: 12px 24px;
+      color: white;
+      border-radius: 4px;
+      font-size: 1.25rem;
+      box-shadow: inset 0 0 0 0 #3776D3;
+      transition: box-shadow 0.3s ease-out;
+      z-index: 1000;
+    }
+    
+    .btnhaibhai:hover {
+      box-shadow: inset 155px 0 0 0 #181818;
+    }
+    
+
+    @media (max-width: 1024px) {
+      .btnhaibhai {
+        font-size: 1.1rem;
+        padding: 10px 20px;
+        top: 50vh;
+        left: 4vw;
+      }
+    }
+    
+    @media (max-width: 768px) {
+      .btnhaibhai {
+        font-size: 1rem;
+        padding: 8px 16px;
+        top: 45vh;
+        left: 3vw;
+      }
+    }
+    
+    @media (max-width: 480px) {
+      .btnhaibhai {
+        font-size: 0.9rem;
+        padding: 6px 12px;
+        top: 40vh;
+        left: 2vw;
+      }
+    }
+    
+    
+    .inheader {
+      text-align: center;
+      padding: 20vh 5vw;
+      background: #00356A;
+      color: white;
+    }
+    
+    /* Tablet screens */
+    @media (max-width: 1024px) {
+      .inheader {
+        padding: 12vh 4vw;
+      }
+    }
+    
+    /* Mobile screens */
+    @media (max-width: 768px) {
+      .inheader {
+        padding: 10vh 3vw;
+      }
+    }
+    
+    /* Extra small screens */
+    @media (max-width: 480px) {
+      .inheader {
+        padding: 8vh 2vw;
+      }
+    }
+ 
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      margin-top: 40px;
+    }
+ 
+    .feature-box {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      min-width: 30%;
+      padding: 50px;
+      margin-bottom: 30px;
+      height: auto;
+    }
+    .feature-box2 {
+      background-color: #DEEFFF;
+      border-radius: 23px;
+      min-width: 30%;
+      padding: 45px 95px;
+      margin-bottom: 40px;
+      transition: 0.2s;
+      height: auto;
+    }
+    .feature-box2:hover{
+      background-color: #d1e9ff;
+      
+    }
+ 
+    .cta2 {
+      position: sticky;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) translateX(390px) translateY(100px);
+      text-align: center;
+      font-family: 'Poppins', sans-serif;
+      font-size: 2.5vw;
+      max-width: 800px;
+      padding: 1rem;
+      z-index: 1000;
+    }
+    
+    
+    
+    @media (max-width: 1024px) {
+      .cta2 {
+        font-size: 3.5vw;
+        max-width: 700px;
+      }
+    }
+    
+    @media (max-width: 768px) {
+      .cta2 {
+        font-size: 4.5vw;
+        max-width: 600px;
+      }
+    }
+    
+    @media (max-width: 480px) {
+      .cta2 {
+        font-size: 5.5vw;
+        max-width: 500px;
+      }
+    }
+
+    .cta3 {
+      position: sticky;
+      transform: translate(-50%, -50%) translateX(570px) translateY(100px);
+      text-align: center;
+      font-family: 'Poppins', sans-serif;
+      font-size: 2.5vw;
+      max-width: 800px;
+      padding: 1rem;
+      z-index: 1000;
+    }
+    .link1 {
+      text-decoration: none;
+      color: #e4e4e4;
+    }
+    .link2 {
+      text-decoration: none;
+      color: #e4e4e4;
+    }
+    .link3 {
+      text-decoration: none;
+      color: #e4e4e4;
+    }
+    .link4 {
+      text-decoration: none;
+      color: #e4e4e4;
+    }
+    .link5 {
+      text-decoration: none;
+      color: #e4e4e4;
+    }
+    .link6 {
+      text-decoration: none;
+      color: #e4e4e4;
+    }
+    .link7 {
+      text-decoration: none;
+      color: #e4e4e4;
+    }
+    .link8 {
+      text-decoration: none;
+      color: #e4e4e4;
+    }
+    .link9 {
+      text-decoration: none;
+      color: #e4e4e4;
+    }
+    .link10 {
+      text-decoration: none;
+      color: #e4e4e4;
+    }
+    .link11{
+      text-decoration: none;
+      color: #e4e4e4;
+    }
+    .link12 {
+      text-decoration: none;
+      color: #e4e4e4;
+    }
+    
+    @media (max-width: 1024px) {
+      .cta3 {
+        font-size: 3.5vw;
+        max-width: 700px;
+      }
+    }
+    
+    @media (max-width: 768px) {
+      .cta3 {
+        font-size: 4.5vw;
+        max-width: 600px;
+      }
+    }
+    
+    @media (max-width: 480px) {
+      .cta3 {
+        font-size: 5.5vw;
+        max-width: 500px;
+      }
+    }
+ 
+    .cta button {
+      padding: 15px 30px;
+      transform: translate(-50%, -50%) translateX(566px) translateY(35px);
+      background-color: #3776D3;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: ease-out 0.3s;
+    }
+    .cta button:hover {
+      box-shadow: inset 200px 0 0 0 #181818;
+    }
+    .cloud {
+        font-size: 30px;
+      
+    }
+    .cloud2 {
+      font-size: 30px;
+      
+    }
+    .cloud3 {
+      font-size: 30px;
+      font-family: 'Poppins', sans-serif;
+      
+    }
+    .cloud4 {
+      font-size: 30px;
+      font-family: 'Poppins', sans-serif;
+    }
+    .cloud5 {
+      font-size: 30px;
+      font-family: 'Poppins', sans-serif;
+    }
+    .cloud6 {
+      font-size: 30px;
+      font-family: 'Poppins', sans-serif;
+    }
+    .img {
+      position: sticky;
+      width: 6vw; /* Responsive width */
+      transform: translate(0, 0); /* Initial transform */
+      z-index: 10;
+    }
+    
+    /* Specific positioning for each image */
+    .img1 {
+        position: sticky;
+        width: 4vw;
+        transform: translate(-50%, -50%) translateX(32px) translateY(-138px);
+    }
+    
+    .img2 {
+      position: sticky;
+      width: 4vw;
+      transform: translate(-50%, -50%) translateX(20px) translateY(-136px);
+    }
+    
+    .img3 {
+      width: 4vw;
+      top: 50vh;
+      left: 30vw;
+      transform: translate(-50%, -50%) translateX(29px) translateY(-135px);
+    }
+    
+    .img4 {
+      width: 4vw;
+      top: 50vh;
+      left: 70vw;
+      transform: translate(-50%, -50%) translateX(29px) translateY(-135px);
+    }
+
+    @media (max-width: 768px) {
+      .img {
+        width: 4vw;
+      }
+    
+      .img1, .img2 {
+        top: 25vh;
+      }
+    
+      .img3, .img4 {
+        top: 55vh;
+      }
+    }
+    /* Common styles for all cards */
+.cards1, .cards2, .cards3 {
+  position: relative;
+  width: auto; /* Adjust width as needed */
+  max-width: 390px;
+  height: auto;
+  padding: 1rem;
+  box-sizing: border-box;
+  border-radius: 8px;
+  display: block;
+  width: 100%;
+}
+
+/* Specific positioning for each card */
+.cards1 {
+  bottom: 560px;
+  right: 100px;
+}
+
+.cards2 {
+  left: 33.1%;
+  bottom: 1329px;
+}
+
+.cards3 {
+  left: 75.6%;
+  bottom: 2100px;
+
+}
+
+@media (max-width: 1024px) {
+  .cards1, .cards2, .cards3 {
+    flex: 1 1 45%;
+  }
+}
+
+@media (max-width: 768px) {
+  .cards1, .cards2, .cards3 {
+    flex: 1 1 100%;
+  }
+}
+    .now1{
+      position: sticky;
+      width: auto;
+      transform: translate(0, 0) translateX(131px) translateY(-1245px);
+      padding: 8px 37px;
+      border-radius: 20px;
+      font-size: 1.1rem;
+      border: 2px solid #000000;
+      background: none;
+      transition: 0.3s ease;
+      color: black;
+      white-space: nowrap;
+      box-sizing: border-box;
+      z-index: 10;
+    }
+    .now1:hover{
+      background-color: black;
+      color: white;
+    }
+    .now2{
+      position: sticky;
+      width: auto;
+      transform: translate(0, 0) translateX(610px) translateY(-2014px);
+      padding: 8px 37px;
+      border-radius: 20px;
+      font-size: 1.1rem;
+      border: 2px solid #000000;
+      background: none;
+      transition: 0.3s ease;
+      color: black;
+      white-space: nowrap;
+      box-sizing: border-box;
+      z-index: 10;
+    }
+    .now2:hover{
+      background-color: black;
+      color: white;
+    }
+    .now3 {
+     position: sticky;
+      width: auto;
+      transform: translate(0, 0) translateX(1094px) translateY(-2779px);
+      padding: 8px 37px;
+      border-radius: 20px;
+      font-size: 1.1rem;
+      border: 2px solid #000000;
+      background: none;
+      transition: 0.3s ease;
+      color: black;
+      white-space: nowrap;
+      box-sizing: border-box;
+      z-index: 10;
+    }
+    
+    /* Hover effect */
+    .now3:hover {
+      background-color: black;
+      color: white;
+    }
+    
+    /* Responsive tweaks (only visual, not position) */
+    @media (max-width: 1024px) {
+      .now3 {
+        font-size: 1rem;
+        padding: 10px 24px;
+      }
+    }
+    
+    @media (max-width: 768px) {
+      .now3 {
+        font-size: 0.95rem;
+        padding: 8px 20px;
+      }
+    }
+    
+    @media (max-width: 480px) {
+      .now3 {
+        font-size: 0.85rem;
+        padding: 6px 16px;
+      }
+    }
+    .p1 {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 320;
+      font-size: 25px;
+      width: 100%;
+      max-width: 200%;
+      height: 200px; /* Set a fixed or % height */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-sizing: border-box;
+      padding: 20px;
+      width: 100vw;
+      position: sticky;
+      width: 4vw;
+      transform: translate(-50%, -50%) translateX(3px) translateY(-664px);
+    }
+    .p2 {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 320;
+      font-size: 25px;
+      width: 100%;
+      max-width: 100%;
+      height: 200px; /* Set a fixed or % height */
+      justify-content: center;
+      align-items: center;
+      box-sizing: border-box;
+      padding: 20px;
+      width: 4vw;
+      transform: translate(-50%, -50%) translateX(450px) translateY(-1386px);
+    }
+    .p3 {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 320;
+      font-size: 25px;
+      width: 100%;
+      max-width: 100%;
+      height: 200px; /* Set a fixed or % height */
+      justify-content: center;
+      align-items: center;
+      box-sizing: border-box;
+      padding: 20px;
+      width: 4vw;
+      transform: translate(-50%, -50%) translateX(935px) translateY(-2152px);
+    }
+    .imgofbak{
+      width: 1350px;
+      position: absolute;
+      top: 2765px;
+    }
+    .divoftextofimgback {
+      position: absolute;
+      top: 3460px;
+      font-family: 'Poppins', sans-serif;
+      font-size: 19px;
+    }
+    .h2ofimgbak {
+      font-weight: 500;
+    }
+    .btnhaibhai2{
+      background-color: #3776D3;
+      border: 0px;
+      padding: 12px 24px;
+      color: white;
+      border-radius: 4px;
+      font-size: 20px;
+      position: absolute;
+      box-shadow: inset 0 0 0 0 #3776D3;
+      top: 400px;
+      left: 0px;
+      transition: ease-out 0.3s;
+    }
+    .btnhaibhai2:hover{
+      box-shadow: inset 155px 0 0 0 #181818;
+    }
+    .divunderimgbak {
+      color: white;
+      position: relative;
+      transform: translate(-50%, -50%) translateX(285px) translateY(1354.4px);
+      width: 400px;
+      font-family: 'Poppins', sans-serif;
+      font-size: 18px;
+      font-weight: 400;
+    }
+    .behindthedivunder{
+      background-color: #00356A;
+      width: 1100px;
+      height: 320px;
+      position: relative;
+      transform: translate(-50%, -50%) translateX(575px) translateY(1731.5px);
+      border-radius: 25px;
+    }
+    .webdesignimg {
+      position: absolute;
+      width: 392px;
+      top: -20px;
+      left: 649px;
+      border-top-right-radius: 25px;
+      border-bottom-right-radius: 25px;
+    }
+    .arrow {
+      font-size: 40px;
+      position: absolute;
+      top: 199px;
+      transition: 0.3s;
+      text-decoration: none;
+      color: white;
+    }
+    .arrow:hover{
+      color: #FF17D8;
+    }
+    .footer {
+      position: absolute;
+      top: 4750px;
+      background: rgb(33, 33, 33);
+      width: auto;
+      min-width: 9000px;
+      height: 320px;
+    }
+    .crfooter {
+      color: white;
+      position: absolute;
+      top: 4769px;
+      font-family: 'Poppins', sans-serif;
+      left: 100px;
+    }
+    .crfooter2 {
+      color: white;
+      position: absolute;
+      top: 4769px;
+      font-family: 'Poppins', sans-serif;
+      left: 400px;
+    }
+    .crfooter3 {
+      color: white;
+      position: absolute;
+      top: 4769px;
+      font-family: 'Poppins', sans-serif;
+      left: 950px;
+    }
+    .crfooter4 {
+      color: white;
+      position: absolute;
+      top: 4769px;
+      font-family: 'Poppins', sans-serif;
+      left: 700px;
+    }
+    .crfooter5 {
+      color: white;
+      position: absolute;
+      top: 4769px;
+      font-family: 'Poppins', sans-serif;
+      left: 700px;
+    }
+    .email-box {
+      max-width: 320px;
+      margin: 2rem auto;
+      font-family: Arial, sans-serif;
+      margin-top: -10px;
+    }
+    
+    .email-box input {
+      width: 100%;
+      font-size: 1rem;
+      padding: 0.5em 0;
+      background: none;
+      border: none;
+      /* transparent bottom border that will show the gradient */
+      border-bottom: 2px solid transparent;
+      /* use border-image for a colorful underline */
+      border-image: linear-gradient(90deg, #ffffff, #ffffff, #ffffff) 1;
+      transition: border-image 0.3s ease;
+      color: #ffffff;
+    }
+    
+    /* on focus, animate the gradient (optional) */
+    .email-box input:focus {
+      outline: none;
+      /* you can change the gradient here if you want a different focus effect */
+      border-image: linear-gradient(90deg, #d400ff, #ffffff, #ffffff) 1;
+    }
+    
+    /* placeholder color decoration */
+    .email-box input::placeholder {
+      color: #999;
+      opacity: 1; /* Firefox */
+      /* add a little letter‑spacing for style */
+      letter-spacing: 0.5px;
+    }
+    .a {
+      transition: 0.3s;
+    }
+    .a:hover {
+      color: #FF17D8; 
+      transition: 0.3s;
+    }
+    .b {
+      transition: 0.3s;
+    }
+    .b:hover {
+      color: #FF17D8; 
+      transition: 0.3s;
+    }
+    .c {
+      transition: 0.3s;
+    }
+    .c:hover {
+      color: #FF17D8; 
+      transition: 0.3s;
+    }
+    .d {
+      transition: 0.3s;
+    }
+    .d:hover {
+      color: #FF17D8; 
+      transition: 0.3s;
+    }
+    .e {
+      transition: 0.3s;
+    }
+    .img12 {
+      position: sticky;
+      transform: translate(0, 0) translateX(251px) translateY(110px);
+      width: 20px;
+      transition: 0.3s;
+
+    }
+    .img12:hover{
+      transition: 0.3s;
+      width: 25px;
+    }
+    .img13 {
+      position: sticky;
+      transform: translate(0, 0) translateX(261px) translateY(110px);
+      width: 20px;
+      transition: 0.3s;
+
+    }
+    .img13:hover{
+      width: 25px;
+      transition: 0.3s;
+    }
+    .img14 {
+      position: sticky;
+      transform: translate(0, 0) translateX(271px) translateY(110px);
+      width: 20px;
+      transition: 0.3s;
+    }
+    .img14:hover{
+    transition: 0.3s;
+    width: 25px;
+    }
+    .img15 {
+      position: sticky;
+      transform: translate(0, 0) translateX(281px) translateY(110px);
+      width: 20px;
+      transition: 0.3s;
+      }
+    .img15:hover{
+    transition: 0.3s;
+    width: 25px;
+    }  
+    .e:hover {
+      color: #FF17D8; 
+      transition: 0.3s;
+    }
+    .f {
+      transition: 0.3s;
+    }
+    .f:hover {
+      color: #FF17D8; 
+      transition: 0.3s;
+    }
+    .g {
+      transition: 0.3s;
+    }
+    .g:hover {
+      color: #FF17D8; 
+      transition: 0.3s;
+    }
+    .h {
+      transition: 0.3s;
+    }
+    .h:hover {
+      color: #FF17D8; 
+      transition: 0.3s;
+    }
+    .l {
+      transition: 0.3s;
+    }
+    .l:hover {
+      transition: 0.3s;
+      color: #FF17D8;
+    }
+    .k {
+      transition: 0.3s;
+      text-decoration: none;
+    }
+    .k:hover {
+      transition: 0.3s;
+      color: #FF17D8;
+    }
+
+ 
+    @media (max-width: 100px) {
+      .feature-box {
+        width: 10%;
+      }
+    }
+</style>
+</head>
+<body>
+ 
+<div style="text-align: left;" class="inheader">
+    <h1 class="H1forheader"><strong>BEHIND THE SCENES:</strong><span style="font-weight: 300;"><em> What <br> Makes Cloud Hosting So <br> Powerful</em></span></h1>
+    <a href="https://www.example.com">
+      <img class="imgof" src="https://images.cloudrevol.com/assets/headerimg.png" alt="System32">
+  </a>  
+  <a href="https://www.example.com">
+    <img class="crcrcr" src="https://images.cloudrevol.com/emails/staticpglogo.png" alt="System32">
+</a> 
+  </div>
+  <div style="text-align: left;" class="texthaibhaiduhh">
+    <p>Cloud hosting isn’t just a buzzword—it’s the backbone of <br>
+    today’s fast, secure, and scalable websites. </p>
+    <div class="containerofbtn">
+      <a href="https://cloudrevol.com/">
+      <button class="btnhaibhai">Learn More</button>
+      </a>
+    </div>
+  </div>
+ 
+  <div class="container">
+ 
+    <div class="features">
+<div class="feature-box">
+  <img class="pos" src="https://images.cloudrevol.com/emails/smartloadimg.png" alt="Error404">
+<h3 style="font-family: 'Poppins', sans-serif;">Smart load balancing</h3>
+<p>Non-Stop Availability</p>
+</div>
+ 
+<div class="feature-box">
+  <img class="pos" src="https://images.cloudrevol.com/assets/securityimg.png" alt="Error404">
+<h3 style="font-family: 'Poppins', sans-serif;">Enterprise-grade security</h3>
+<p>Free SSL &
+  DDoS defense</p>
+</div>
+ 
+      <div class="feature-box">
+        <img class="pos" src="https://images.cloudrevol.com/assets/backupimg.png" alt="Error404">    
+<h3>Daily backups
+  & recovery</h3>
+<p>Total data safety </p>
+</div>
+ 
+      <div class="feature-box">
+        <img class="pos" src="https://images.cloudrevol.com/assets/cloudserverimg.png" alt="Error404">
+<h3>Distributed
+  cloud servers</h3>
+<p>Peak performance</p>
+</div>
+ 
+      <div class="feature-box">
+        <img class="pos" src="https://images.cloudrevol.com/assets/scalableimg.png  " alt="Error404">
+<h3>Flexible scaling </h3>
+<p>To handle your
+  growth with ease</p>
+</div>
+ 
+      <div class="feature-box">
+<h3>Domain Registration</h3>
+<p>To handle your
+growth with ease</p>
+</div>
+  
+</div>
+ 
+    <div class="cta">
+      <a href="https://cloudrevol.com/">
+<button>Visit CloudRevol</button> 
+</a>
+</div>
+
+<div>
+  <h2 class="cta2">Services</h2>
+  </div>
+ 
+  </div>
+
+</div>
+<style>
+  .metatext {
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: 0.3s;
+  }
+  .metatext:hover {
+    color: #FF17D8;
+    transition: 0.3s;
+  }
+  .meow {
+    text-decoration: none;
+  }
+</style>
+<div class="container2">
+
+  <div class="features">
+<div class="feature-box2">
+<h3 class="cloud" style="font-family: 'Poppins', sans-serif;">Cloud</h3>
+<a class="meow" href="https://cloudrevol.com/operations/cloudoperations ">
+<p class="metatext">Click Me</p>
+</a>
+  <div>
+    <img class="img1" src="https://images.cloudrevol.com/emails/service%20icon%204.png" alt="">
+  </div>
+</div>
+
+<div class="feature-box2">
+<h3 class="cloud2" style="font-family: 'Poppins', sans-serif;">VPS</h3>
+<a class="meow" href="https://cloudrevol.com/operations/vps">
+<p class="metatext">Click Me</p>
+</a>
+<div>
+  <img class="img2" src="https://images.cloudrevol.com/emails/service%20icon%203.png" alt="">
+</div>
+</div>
+
+    <div class="feature-box2">   
+<h3 class="cloud3" >DevOps</h3>
+<a class="meow" href="https://cloudrevol.com/services/devopsservice">
+<p class="metatext">Click Me</p>
+</a>
+<div>
+  <img class="img3" src="https://images.cloudrevol.com/emails/service%20icon%202.png" alt="">
+</div>
+</div>
+
+    <div class="feature-box2">
+<h3 class="cloud4" >c-Panel</h3>
+<a class="meow" href="https://cloudrevol.com/operations/c-Panel">
+<p class="metatext">Click Me</p>
+</a>
+<div>
+  <img class="img4" src="https://images.cloudrevol.com/emails/service%20icon%201.png" alt="">
+</div>
+</div>
+
+
+</div>
+
+
+<div class="cta3">
+<h2>ADDONS</h2>
+</div>
+
+<div>
+<img class="imgofbak" src="https://images.cloudrevol.com/emails/Untitled-2%201%201.png" alt="Talhuh">
+</div>
+
+<div class="divoftextofimgback">
+  <h1 class="h1ofimgbak">ONE CLICK MARKET PLACE</h1>
+<h2 class="h2ofimgbak" >LOREM IPSUM DOLOR SIT LOREM IPSUM
+  <br>DOLOR SIT</h2>
+  <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit, <br>
+    sed diam nonummy nibh euismod Lorem ipsum dolor sit <br>
+    amet, consectetuer adipiscing elit, sed diam nonummy <br>
+    Lorem ipsum dolor sit amet, consectetuer adipiscing elit, <br>
+    sed diam nonummy nibh euismod nibh euismod 
+    </p>
+    <a href="https://console.cloudrevol.com/">
+    <button class="btnhaibhai2">Learn More</button>
+    </a>
+</div>
+
+<div class="behindthedivunder">
+<p></p>
+</div>
+
+<div class="divunderimgbak">
+  <img class="webdesignimg" src="https://images.cloudrevol.com/emails/163260.jpg" alt="Error404">
+  <h1>WORDPRESS</h1>
+  <p>Your WordPress site deserves better.
+   Superfast Hosting
+   24/7 Security
+   Free WooCommerce Setup & Migration
+   Start with CloudRevol today!
+   Built for WordPress and WooCommerce. Try us free!
+    </p>
+    <a href="https://cloudrevol.com/wordpress">
+    <p class="arrow">➜</p>
+    </a>
+</div>
+
+<div class="container3">
+    <img class="cards1" src="https://images.cloudrevol.com/emails/addons%20cards1b%201.png" alt="Error404">
+    <p class="p1">Email Hosting</p>
+    <a href="https://cloudrevol.com/addons">
+    <button class="now1">NOW</button>
+    </a>
+    <img class="cards2" src="https://images.cloudrevol.com/emails/addons%20cards2b%201.png" alt="Error404">
+    <p class="p2">Domain
+      <br>Registration</p>
+       <a href="https://cloudrevol.com/addons">
+    <button href="https://cloudrevol.com/addons" class="now2">NOW</button>
+    </a>
+    <img class="cards3" src="https://images.cloudrevol.com/emails/addons%20cards3b%201.png" alt="Error404">
+    <p class="p3">Application
+      <br> Migration</p>
+             <a href="https://cloudrevol.com/addons">
+    <button href="https://cloudrevol.com/addons" class="now3">NOW</button> 
+    </a>
+</div>
+
+</div>
+
+<div class="footer">
+</div>
+
+<div class="crfooter">
+  <a class="link1" href="https://cloudrevol.com/operations">
+  <p class="h">Our Operations</p>
+  </a>
+  <a class="link2" href="https://cloudrevol.com/services">
+  <p class="g">Our Services</p>
+  </a>
+  <a class="link3" href="https://cloudrevol.com/about">
+  <p class="f">About Us</p>
+  </a>
+  <a class="link4" href="https://cloudrevol.com/addons">
+  <p class="e">Addon</p>
+  </a>
+  <a class="link5" href="https://cloudrevol.com/migration">
+  <p class="l">Migration</p>
+  </a>
+  <a class="link6"  href="https://cloudrevol.com/Performance">
+  <p class="k">Performance</p>
+  </a>
+</div>
+<div class="crfooter2">
+  <a class="link7" href="https://cloudrevol.com/testimonial">
+  <p class="d">Testimonials</p>
+  </a>
+  <a class="link8" href="https://cloudrevol.com/acceleronx">
+  <p class="c">AcceleronX</p>
+  </a>
+  <a class="link9" href="https://cloudrevol.com/comparison">
+  <p class="b">Hosting-Comparison</p>
+  </a>
+  <a class="link10" href="https://cloudrevol.com/pricelist">
+  <p class="a">Price-List</p>
+  </a>
+</div>
+<div class="crfooter4">
+  <a class="link7" href="https://cloudrevol.com/wordpress">
+  <p class="d">WordPress</p>
+  </a>
+  <a class="link8" href="https://cloudrevol.com/laravel">
+  <p class="c">Laravel</p>
+  </a>
+  <a class="link9" href="https://cloudrevol.com/magento">
+  <p class="b">Magento</p>
+  </a>
+  <a class="link10" href="https://cloudrevol.com/nodejs">
+  <p class="a">Node Js</p>
+  </a>
+  <a class="link11" href="https://cloudrevol.com/java">
+  <p class="a">Java</p>
+  </a>
+  <a class="link12" href="https://cloudrevol.com/wordpress">
+  <p class="a">Register</p>
+  </a>
+</div>
+<div class="crfooter3">
+  <p>Contact Us:</p>
+  <div class="email-box">
+    <input
+      id="email"
+      type="email"
+      placeholder="Enter Your Email"
+      required
+    />
+  </div>
+</div>
+<div class="crfooter5">
+  <a href="https://www.instagram.com/cloudrevol/">
+  <img class="img12" src="https://images.cloudrevol.com/assets/instagram.png" alt="">
+  </a>
+  <a href="https://www.linkedin.com/company/cloudrevol/">
+  <img class="img13" src="https://images.cloudrevol.com/assets/linkedin.png" alt="">
+  </a>
+  <a href="https://x.com/CloudRevol?t=TV_JByEPED5HWBiooife2A&s=09">
+  <img class="img14" src="https://images.cloudrevol.com/assets/twitter.png" alt="">
+  </a>
+  <a class="link10" href="https://www.facebook.com/cloudrevol">
+  <img class="img15" src="https://images.cloudrevol.com/assets/facebook.png" alt="">
+  </a>
+  </a>
+</div>
+</body>
+</html>
